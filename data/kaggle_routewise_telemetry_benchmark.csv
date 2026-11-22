@@ -1,0 +1,7 @@
+route_id,origin_hub,destination_hub,assigned_driver,vehicle_vin,total_distance_km,scheduled_duration_hrs,actual_duration_hrs,delay_minutes,delay_classification,traffic_congestion_level,geofence_status,fuel_efficiency_km_l,delivery_status
+RW-401,Chicago Hub (IL),Detroit Depot (MI),Marcus Vance,1FTFW1ED8MFC10921,458.0,4.5,5.8,78,SEVERE_HIGHWAY_INCIDENT,HEAVY,OFF_SCHEDULE,2.5,DELAYED_FLAGGED
+RW-402,Indianapolis Hub (IN),Columbus Depot (OH),Sarah Jenkins,3AKJHHDR5LS981244,282.0,3.0,3.1,6,NORMAL_MINOR_VARIANCE,LOW,IN_ZONE,3.1,ON_TIME
+RW-403,Detroit Depot (MI),Cleveland Terminal (OH),Carlos Ortiz,1NKHHMDX9MM871239,273.5,2.8,3.9,66,BORDER_CUSTOMS_HOLD,SEVERE,STATIONARY_ALERT,2.3,DELAYED_FLAGGED
+RW-404,Columbus Depot (OH),Pittsburgh Hub (PA),Elena Rostova,2FTNE24L2WCA44192,298.0,3.2,3.3,6,NORMAL_MINOR_VARIANCE,LOW,IN_ZONE,3.0,ON_TIME
+RW-405,Dallas Central (TX),Houston Port (TX),David Chen,3AKJGLDR7NS119842,385.0,4.0,5.4,84,FLASH_FLOOD_REROUTE,SEVERE,DETOUR_DETECTED,2.4,DELAYED_FLAGGED
+RW-406,Atlanta Hub (GA),Jacksonville Terminal (FL),Robert Kowalski,1FT8W3BT9NEC449102,557.0,5.5,5.6,6,CLEAR_CORRIDOR,MINIMAL,IN_ZONE,3.2,COMPLETED
